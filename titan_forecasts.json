@@ -1,0 +1,111 @@
+{
+  "records": [
+    {
+      "game": "GA Pick-3 Midday",
+      "draw": "Midday",
+      "date": "2025-12-23",
+      "number": "258",
+      "confidence": 97
+    },
+    {
+      "game": "GA Pick-3 Midday",
+      "draw": "Midday",
+      "date": "2025-12-23",
+      "number": "285",
+      "confidence": 95
+    },
+    {
+      "game": "GA Pick-3 Midday",
+      "draw": "Midday",
+      "date": "2025-12-23",
+      "number": "457",
+      "confidence": 89
+    },
+    {
+      "game": "GA Pick-3 Midday",
+      "draw": "Midday",
+      "date": "2025-12-23",
+      "number": "485",
+      "confidence": 89
+    },
+    {
+      "game": "GA Pick-3 Midday",
+      "draw": "Midday",
+      "date": "2025-12-23",
+      "number": "425",
+      "confidence": 88
+    }
+  ],
+  "forecasts": [
+    {
+      "number": "1391",
+      "confidence": 97,
+      "game": "FL Pick-4",
+      "draw_type": "Midday",
+      "date": "2025-12-23",
+      "priority": "\ud83d\udca0 Titan Prime"
+    },
+    {
+      "number": "4937",
+      "confidence": 86,
+      "game": "FL Pick-4",
+      "draw_type": "Midday",
+      "date": "2025-12-23",
+      "priority": "\u26aa Normal"
+    },
+    {
+      "number": "4227",
+      "confidence": 85,
+      "game": "FL Pick-4",
+      "draw_type": "Midday",
+      "date": "2025-12-23",
+      "priority": "\u26aa Normal"
+    },
+    {
+      "number": "5517",
+      "confidence": 83,
+      "game": "FL Pick-4",
+      "draw_type": "Midday",
+      "date": "2025-12-23",
+      "priority": "\u26aa Normal"
+    },
+    {
+      "number": "2696",
+      "confidence": 83,
+      "game": "FL Pick-4",
+      "draw_type": "Midday",
+      "date": "2025-12-23",
+      "priority": "\u26aa Normal"
+    },
+    {
+      "game": "FL Pick-4",
+      "draw_type": "Midday",
+      "number": "6691",
+      "confidence": 95
+    },
+    {
+      "game": "FL Pick-4",
+      "draw_type": "Midday",
+      "number": "8239",
+      "confidence": 88
+    },
+    {
+      "game": "FL Pick-4",
+      "draw_type": "Midday",
+      "number": "8741",
+      "confidence": 87
+    },
+    {
+      "game": "FL Pick-4",
+      "draw_type": "Midday",
+      "number": "9683",
+      "confidence": 86
+    },
+    {
+      "game": "FL Pick-4",
+      "draw_type": "Midday",
+      "number": "6750",
+      "confidence": 99
+    }
+  ]
+}
